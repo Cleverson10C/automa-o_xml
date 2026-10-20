@@ -1,0 +1,30 @@
+﻿Arquivo de origem:;"nfe.xml; 2002"
+Data de emissão:;2026-10-20T13:45:00
+Emitente:;Tech Solutions Comércio LTDA
+CNPJ do emitente:;11222333000144
+Destinatário:;Maria Oliveira
+CPF do destinatário:;12345678901
+Total da nota:;R$ 6.650,00
+ICMS total da nota:;R$ 1.062,00
+
+Produtos da nota
+Código;Descrição;Quantidade;Valor do produto;ICMS do produto;Alíquota ICMS
+001;Notebook Dell Inspiron;1,00;R$ 4.200,00;R$ 756,00;18,00%
+002;"Monitor LG 24""";2,00;R$ 1.700,00;R$ 306,00;18,00%
+003;Teclado Mecânico;3,00;R$ 750,00;;
+
+Arquivo de origem:;"nfe2.xml; 3050"
+Data de emissão:;2026-09-15T09:30:00
+Emitente:;Casa Conforto Comércio de Móveis
+CNPJ do emitente:;99887766000122
+Destinatário:;Loja Exemplo Distribuidora
+CNPJ do destinatário:;22334455000177
+Total da nota:;R$ 10.300,00
+ICMS total da nota:;R$ 768,00
+
+Produtos da nota
+Código;Descrição;Quantidade;Valor do produto;ICMS do produto;Alíquota ICMS
+101;Geladeira Brastemp Frost Free;2,00;R$ 6.400,00;R$ 768,00;12,00%
+102;Máquina de Lavar Consul 11kg;1,00;R$ 2.100,00;;
+103;Micro-ondas Electrolux 30L;3,00;R$ 1.800,00;;
+

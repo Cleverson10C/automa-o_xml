@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NFe>
+    <infNFe>
+        <ide>
+            <cUF>41</cUF>
+            <cNF>98765432</cNF>
+            <natOp>Venda de Equipamentos de Informática</natOp>
+            <mod>55</mod>
+            <serie>2</serie>
+            <nNF>2002</nNF>
+            <dhEmi>2026-10-20T13:45:00</dhEmi>
+            <tpNF>1</tpNF>
+            <idDest>1</idDest>
+            <cMunFG>4106902</cMunFG>
+        </ide>
+        <emit>
+            <CNPJ>11222333000144</CNPJ>
+            <xNome>Tech Solutions Comércio LTDA</xNome>
+            <IE>123456789</IE>
+            <enderEmit>
+                <xLgr>Av. das Indústrias</xLgr>
+                <nro>500</nro>
+                <xMun>Curitiba</xMun>
+                <UF>PR</UF>
+                <CEP>80000000</CEP>
+            </enderEmit>
+        </emit>
+        <dest>
+            <CPF>12345678901</CPF>
+            <xNome>Maria Oliveira</xNome>
+            <enderDest>
+                <xLgr>Rua Central</xLgr>
+                <nro>250</nro>
+                <xMun>São Paulo</xMun>
+                <UF>SP</UF>
+                <CEP>01000000</CEP>
+            </enderDest>
+        </dest>
+
+        <!-- Produto 1 -->
+        <det nItem="1">
+            <prod>
+                <cProd>001</cProd>
+                <xProd>Notebook Dell Inspiron</xProd>
+                <qCom>1</qCom>
+                <vUnCom>4200.00</vUnCom>
+                <vProd>4200.00</vProd>
+            </prod>
+            <imposto>
+                <ICMS>
+                    <ICMS00>
+                        <orig>0</orig>
+                        <CST>00</CST>
+                        <vBC>4200.00</vBC>
+                        <pICMS>18.00</pICMS>
+                        <vICMS>756.00</vICMS>
+                    </ICMS00>
+                </ICMS>
+                <IPI>
+                    <cEnq>999</cEnq>
+                    <vIPI>0.00</vIPI>
+                </IPI>
+            </imposto>
+        </det>
+
+        <!-- Produto 2 -->
+        <det nItem="2">
+            <prod>
+                <cProd>002</cProd>
+                <xProd>Monitor LG 24"</xProd>
+                <qCom>2</qCom>
+                <vUnCom>850.00</vUnCom>
+                <vProd>1700.00</vProd>
+            </prod>
+            <imposto>
+                <ICMS>
+                    <ICMS00>
+                        <orig>0</orig>
+                        <CST>00</CST>
+                        <vBC>1700.00</vBC>
+                        <pICMS>18.00</pICMS>
+                        <vICMS>306.00</vICMS>
+                    </ICMS00>
+                </ICMS>
+            </imposto>
+        </det>
+
+        <!-- Produto 3 -->
+        <det nItem="3">
+            <prod>
+                <cProd>003</cProd>
+                <xProd>Teclado Mecânico</xProd>
+                <qCom>3</qCom>
+                <vUnCom>250.00</vUnCom>
+                <vProd>750.00</vProd>
+            </prod>
+        </det>
+
+        <total>
+            <vNF>6650.00</vNF>
+            <vICMS>1062.00</vICMS>
+        </total>
+
+        <transp>
+            <modFrete>1</modFrete>
+            <transporta>
+                <CNPJ>55667788000199</CNPJ>
+                <xNome>Translog Transportes LTDA</xNome>
+            </transporta>
+            <vol>
+                <qVol>3</qVol>
+                <esp>Caixa</esp>
+                <pesoL>15.00</pesoL>
+                <pesoB>16.50</pesoB>
+            </vol>
+        </transp>
+
+        <cobr>
+            <dup>
+                <nDup>001</nDup>
+                <dVenc>2026-11-20</dVenc>
+                <vDup>3325.00</vDup>
+            </dup>
+            <dup>
+                <nDup>002</nDup>
+                <dVenc>2026-12-20</dVenc>
+                <vDup>3325.00</vDup>
+            </dup>
+        </cobr>
+
+        <infAdic>
+            <infCpl>Venda parcelada em 2x sem juros.</infCpl>
+        </infAdic>
+    </infNFe>
+</NFe>

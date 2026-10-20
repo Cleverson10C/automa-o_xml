@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NFe>
+    <infNFe>
+        <ide>
+            <cUF>35</cUF>
+            <cNF>45678901</cNF>
+            <natOp>Venda de Eletrodomésticos</natOp>
+            <mod>55</mod>
+            <serie>5</serie>
+            <nNF>3050</nNF>
+            <dhEmi>2026-09-15T09:30:00</dhEmi>
+            <tpNF>1</tpNF>
+            <idDest>2</idDest>
+            <cMunFG>3550308</cMunFG>
+        </ide>
+        <emit>
+            <CNPJ>99887766000122</CNPJ>
+            <xNome>Casa Conforto Comércio de Móveis</xNome>
+            <IE>987654321</IE>
+            <enderEmit>
+                <xLgr>Rua das Palmeiras</xLgr>
+                <nro>1200</nro>
+                <xMun>São Paulo</xMun>
+                <UF>SP</UF>
+                <CEP>04500000</CEP>
+            </enderEmit>
+        </emit>
+        <dest>
+            <CNPJ>22334455000177</CNPJ>
+            <xNome>Loja Exemplo Distribuidora</xNome>
+            <enderDest>
+                <xLgr>Avenida Atlântica</xLgr>
+                <nro>800</nro>
+                <xMun>Rio de Janeiro</xMun>
+                <UF>RJ</UF>
+                <CEP>22000000</CEP>
+            </enderDest>
+        </dest>
+
+        <!-- Produto 1 -->
+        <det nItem="1">
+            <prod>
+                <cProd>101</cProd>
+                <xProd>Geladeira Brastemp Frost Free</xProd>
+                <qCom>2</qCom>
+                <vUnCom>3200.00</vUnCom>
+                <vProd>6400.00</vProd>
+            </prod>
+            <imposto>
+                <ICMS>
+                    <ICMS00>
+                        <orig>0</orig>
+                        <CST>00</CST>
+                        <vBC>6400.00</vBC>
+                        <pICMS>12.00</pICMS>
+                        <vICMS>768.00</vICMS>
+                    </ICMS00>
+                </ICMS>
+            </imposto>
+        </det>
+
+        <!-- Produto 2 -->
+        <det nItem="2">
+            <prod>
+                <cProd>102</cProd>
+                <xProd>Máquina de Lavar Consul 11kg</xProd>
+                <qCom>1</qCom>
+                <vUnCom>2100.00</vUnCom>
+                <vProd>2100.00</vProd>
+            </prod>
+        </det>
+
+        <!-- Produto 3 -->
+        <det nItem="3">
+            <prod>
+                <cProd>103</cProd>
+                <xProd>Micro-ondas Electrolux 30L</xProd>
+                <qCom>3</qCom>
+                <vUnCom>600.00</vUnCom>
+                <vProd>1800.00</vProd>
+            </prod>
+        </det>
+
+        <total>
+            <vNF>10300.00</vNF>
+            <vICMS>768.00</vICMS>
+        </total>
+
+        <transp>
+            <modFrete>0</modFrete>
+            <transporta>
+                <CNPJ>33445566000188</CNPJ>
+                <xNome>Rápido Sul Transportes</xNome>
+            </transporta>
+            <vol>
+                <qVol>6</qVol>
+                <esp>Pallet</esp>
+                <pesoL>250.00</pesoL>
+                <pesoB>270.00</pesoB>
+            </vol>
+        </transp>
+
+        <cobr>
+            <dup>
+                <nDup>001</nDup>
+                <dVenc>2026-10-15</dVenc>
+                <vDup>5150.00</vDup>
+            </dup>
+            <dup>
+                <nDup>002</nDup>
+                <dVenc>2026-11-15</dVenc>
+                <vDup>5150.00</vDup>
+            </dup>
+        </cobr>
+
+        <infAdic>
+            <infCpl>Entrega programada para 5 dias úteis após emissão.</infCpl>
+        </infAdic>
+    </infNFe>
+</NFe>
