@@ -1,14 +1,20 @@
-# Automação de leitura de NF-e em XML
+# 🧾 Automação de Leitura de NF-e
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![XML](https://img.shields.io/badge/XML-527866?style=for-the-badge)
+![CSV](https://img.shields.io/badge/CSV-527866?style=for-the-badge)
+
+## 📋 Sobre o projeto
 
 Este projeto em Python lê arquivos XML de Notas Fiscais Eletrônicas (NF-e), extrai informações da nota e de seus produtos e consolida os dados em um relatório CSV. A ideia é facilitar a consulta dos principais dados sem precisar abrir e analisar cada XML manualmente.
 
-## O que é extraído
+## ✨ O que é extraído
 
 Para cada nota, o programa coleta número e data de emissão, emitente e CNPJ, destinatário e CPF ou CNPJ quando disponíveis, valor total e ICMS total. Para cada produto, coleta código, descrição, quantidade, valor, ICMS e alíquota, quando informados no XML.
 
 O CSV organiza os dados em blocos por nota, com um resumo seguido da tabela de produtos. É salvo em UTF-8 com BOM e usa ponto e vírgula como separador, formato que facilita a abertura em planilhas configuradas para o padrão brasileiro.
 
-## Como funciona
+## ⚙️ Como funciona
 
 1. `main.py` localiza `nfe.xml` e `nfe2.xml` na mesma pasta do programa.
 2. `extracao.py` interpreta cada XML e extrai os campos da nota e dos itens.
@@ -17,11 +23,11 @@ O CSV organiza os dados em blocos por nota, com um resumo seguido da tabela de p
 5. Erros de leitura ou XML inválido são tratados por arquivo: o programa informa o problema e continua com os demais arquivos.
 6. `main.py` grava o resultado em `nfe_detalhes.csv`, formatando valores numéricos no padrão brasileiro (vírgula decimal, ponto de milhar e prefixo `R$` para valores monetários).
 
-## Requisitos
+## 📦 Requisitos
 
 - Python 3.9 ou superior (não há dependências externas; são usadas bibliotecas da própria linguagem).
 
-## Como executar
+## 🚀 Como executar
 
 Coloque os XMLs `nfe.xml` e `nfe2.xml` na pasta do projeto e execute:
 
@@ -31,7 +37,7 @@ python main.py
 
 O relatório `nfe_detalhes.csv` será criado ou sobrescrito nessa mesma pasta. Se um arquivo esperado não existir, o programa informa isso e continua. Ao final, exibe a quantidade de notas processadas e itens exportados.
 
-## Estrutura do projeto
+## 🗂️ Estrutura do projeto
 
 ```text
 .
@@ -42,10 +48,18 @@ O relatório `nfe_detalhes.csv` será criado ou sobrescrito nessa mesma pasta. S
 └── nfe_detalhes.csv    # Relatório gerado pela execução
 ```
 
-## Tratamento e limites
+## 📌 Tratamento e limites
 
 O projeto contempla XML malformado, arquivos que não podem ser lidos, campos ausentes, XMLs com ou sem namespace e variações na estrutura do grupo de ICMS. Um erro em um arquivo não impede a tentativa de processar os outros.
 
 Atualmente, os nomes dos arquivos de entrada estão definidos diretamente em `main.py`. Para processar outros arquivos, ajuste a lista `arquivos_xml` no código. O programa extrai os campos disponíveis, mas não valida a NF-e contra um schema oficial nem verifica regras fiscais. Dados ausentes permanecem em branco no CSV.
 
 > Os XMLs de exemplo contêm dados fictícios. Ao trabalhar com documentos reais, proteja informações fiscais e pessoais e evite publicar os arquivos ou o CSV em repositórios públicos.
+
+## 👨‍💻 Desenvolvedor
+
+**Cleverson dos Passos**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Cleverson10C-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cleverson10C)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-www.cleversondev.com.br-0F766E?style=for-the-badge)](https://www.cleversondev.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cleverson%20dos%20Passos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cleverson-dos-passos/)
