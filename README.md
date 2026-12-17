@@ -11,7 +11,16 @@
 
 ## 📋 Sobre o projeto
 
-Este projeto em Python lê arquivos XML de Notas Fiscais Eletrônicas (NF-e), extrai informações da nota e de seus produtos e consolida os dados em um relatório CSV. A ideia é facilitar a consulta dos principais dados sem precisar abrir e analisar cada XML manualmente.
+A **Automação de Leitura de NF-e** reúne dados de notas fiscais eletrônicas em um CSV para facilitar a conferência de compras e a consulta dos produtos registrados.
+
+### Como funciona na prática
+
+1. O script lê os arquivos XML indicados e extrai dados de emissão, emitente, destinatário, valores, ICMS e informações de cada item.
+2. O relatório agrupa os produtos pela nota de origem e formata os valores no padrão brasileiro. Se um XML estiver ausente ou ilegível, o script informa a ocorrência e continua com os outros arquivos.
+
+### Como o projeto é construído
+
+A implementação separa a leitura do XML da exportação do CSV. O relatório pode ser aberto em uma planilha para conferência.
 
 ## ✨ O que é extraído
 
