@@ -1,5 +1,10 @@
 # 🧾 Automação de Leitura de NF-e
 
+<p align="center">
+  <a href="docs/images/nfe-automacao.webp"><img src="docs/images/nfe-automacao.webp" alt="Dois arquivos XML de notas fiscais convertidos em um único relatório CSV" width="47%"></a>
+  <a href="docs/images/nfe-relatorio.webp"><img src="docs/images/nfe-relatorio.webp" alt="Relatório com o total de uma nota de exemplo e uma tabela dos produtos extraídos" width="47%"></a>
+</p>
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-527866?style=for-the-badge)
 ![CSV](https://img.shields.io/badge/CSV-527866?style=for-the-badge)
